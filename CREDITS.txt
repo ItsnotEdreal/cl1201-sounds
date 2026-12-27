@@ -1,0 +1,7 @@
+Engine sounds for the CL-1201, made from two recordings by Beeld en Geluid (Netherlands Institute for Sound and Vision), licence CC BY-SA 3.0:
+- "Schiphol, starten en taxien van een Boeing 747"
+  https://commons.wikimedia.org/wiki/File:Schiphol,_starten_en_taxi%C3%ABn_van_een_Boeing_747_-_SoundCloud_-_Beeld_en_Geluid.ogg
+- "Het taxien en opstijgen van verschillende soorten vliegtuigen"
+  https://commons.wikimedia.org/wiki/File:Het_taxi%C3%ABn_en_opstijgen_van_verschillende_soorten_vliegtuigen_-_SoundCloud_-_Beeld_en_Geluid.ogg
+Changes: cut, levelled, filtered and turned into seamless loops.
+These files are shared under the same licence: https://creativecommons.org/licenses/by-sa/3.0/
