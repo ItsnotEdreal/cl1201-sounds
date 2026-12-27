@@ -6,5 +6,5 @@ Engine sounds for the CL-1201, made from two recordings by Beeld en Geluid (Neth
 Changes: cut, levelled, filtered and turned into seamless loops.
 These files are shared under the same licence: https://creativecommons.org/licenses/by-sa/3.0/
 
-Warning voice, tyres, gear motor and wind (cl1201_voice, cl1201_touch, cl1201_motor, cl1201_wind): generated for this project, no recordings used, free to use (CC0).
+Warning voice, tyres, gear motor and wind (cl1201_voice, cl1201_voice2, cl1201_touch, cl1201_motor, cl1201_wind): generated for this project, no recordings used, free to use (CC0).
 The voice was spoken by Piper with the voice en_US-ljspeech-medium, trained on the public domain LJ Speech Dataset (https://keithito.com/LJ-Speech-Dataset/).
