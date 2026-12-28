@@ -1,0 +1,2 @@
+h60_socal_<zoom>_<x>_<y>.jpg
+Overview pictures drawn from the data of the Garry's Mod workshop map gmx_socal (3862146390), for the map tablet of the ZERT 01 helicopter.
