@@ -1,0 +1,3 @@
+h60_gun3.ogg, h60_gun3_far.ogg, h60_gun3_tail.ogg
+Made from recordings of The Free Firearm Sound Library (Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney), CC0 public domain
+https://opengameart.org/content/the-free-firearm-sound-library
