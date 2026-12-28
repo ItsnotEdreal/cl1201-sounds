@@ -1,0 +1,12 @@
+Addition to h60_CREDITS.txt: these h60_ files do not come from the sound bank of the H-60M project.
+
+h60_gun.ogg, h60_gun_tail.ogg, h60_gun_far.ogg
+  Made from a U.S. Army video by Sgt. Michael Westendorf, public domain:
+  "B-Roll- Soldiers practice operating a 50 -caliber machine gun (977575)", Wikimedia Commons.
+  Cut, equalised, a synthetic low thump added.
+h60_voice.ogg
+  Synthetic voice: Piper, en_US-ljspeech (public domain dataset).
+h60_warn.ogg
+  Synthetic tone made for this helicopter.
+h60_letters.png
+  From the decal sheet of the H-60M project by Delta Simulations, GPL-3.0, see h60_LICENSE.txt.
