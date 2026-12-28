@@ -1,0 +1,6 @@
+Addition to h60_CREDITS.txt: these h60_ files do not come from the sound bank of the H-60M project.
+
+h60_gun2.ogg, h60_gun2_far.ogg, h60_gun2_tail.ogg
+  Partly made from a U.S. Army video by Sgt. Michael Westendorf, public domain:
+  "B-Roll- Soldiers practice operating a 50 -caliber machine gun (977575)", Wikimedia Commons.
+  Single shots cut out and filtered; synthetic muzzle blast, ground echo and rumble added.
