@@ -1,0 +1,4 @@
+h60_gun4.ogg, h60_gun4_far.ogg, h60_gun4_tail.ogg
+Source: "50 Caliber Machine Gun Sound Effect" by Sound Effect Database, https://soundeffectdatabase.com
+Copyright 2023 Sound Effect Database. Used under a licence from Sound Effect Database; the GPL and CC0 notices of other files here do not cover these three.
+Changed: cut into single shots, moved to 550 rounds a minute, looped, tone and loudness adjusted.
