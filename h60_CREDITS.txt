@@ -1,0 +1,12 @@
+Files h60_*.ogg
+
+Helicopter sounds from the MSFS H-60M project by Delta Simulations
+https://github.com/Delta-Simulations/MSFS-H-60M
+
+Licence: GNU General Public License v3.0, full text in h60_LICENSE.txt.
+These converted files are shared under the same licence.
+
+Changes made: extracted from the project's sound bank and converted to
+Ogg Vorbis, volume adjusted, most files mixed to mono, loop seams smoothed.
+
+This credit and licence apply only to the h60_ files in this folder.
