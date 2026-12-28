@@ -1,0 +1,6 @@
+Addition to h60_CREDITS.txt: these h60_ files do not come from the sound bank of the H-60M project.
+
+h60_alarms.ogg
+  Alarm tones made with a script for this helicopter.
+h60_voice2.ogg
+  Synthetic voice: Piper, en_US-ljspeech (public domain dataset).
