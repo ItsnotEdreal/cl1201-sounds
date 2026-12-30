@@ -8,3 +8,8 @@ These files are shared under the same licence: https://creativecommons.org/licen
 
 Warning voice, tyres, explosion, gear motor and wind (cl1201_voice, cl1201_voice2, cl1201_voice3, cl1201_voice4, cl1201_touch, cl1201_touch2, cl1201_motor, cl1201_wind): generated for this project, no recordings used, free to use (CC0).
 The voice was spoken by Piper with the voice en_US-ljspeech-medium, trained on the public domain LJ Speech Dataset (https://keithito.com/LJ-Speech-Dataset/).
+
+cvn68_abandon.ogg, cvn68_leave.ogg, cvn68_flood.ogg, cvn68_dying.ogg
+  Ship's horn (abandon): "Cruise ship Albatros ship horn" by Tvabutzku1234, Wikimedia Commons, CC0, rearranged.
+  Alarm (flood, dying): "Surface ship - Collision Alarm - USS San Diego (AFS-6)", US Navy, Wikimedia Commons, public domain, edited.
+  Voice (abandon, leave, flood): synthetic, Microsoft David text-to-speech, with a loudspeaker effect.
